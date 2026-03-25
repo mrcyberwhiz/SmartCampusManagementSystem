@@ -1,0 +1,16 @@
+packages:
+  "date-fns": "For formatting dates and times nicely"
+  "recharts": "For dashboard charts and analytics visualizations"
+  "lucide-react": "Already in stack, but noting for explicit icon usage"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/campus/public/images/dashboard-banner.png"
+    description: "Abstract architectural 3D render of a modern smart campus building with soft blue and indigo lighting, glass elements, and a clean enterprise aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated Orval hooks from @workspace/api-client-react
+  - Forms use controlled state and native FormData with manual casting to match API types
+  - Modals/Dialogs are used for all Create/Edit actions
